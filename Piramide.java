@@ -1,14 +1,14 @@
-public class Piramide {
+public class Piramide {/*aqui es donde hacemos todos los calculos de la piramide*/
 
     private double ladoBase;
     private double altura;
 
-    public Piramide(double ladoBase, double altura) {
+    public Piramide(double ladoBase, double altura) { /*aqui se determina los valores que introduce el usuario para usarlos aqui */
         this.ladoBase = ladoBase;
         this.altura = altura;
     }
 
-    public double getLadoBase() {
+    public double getLadoBase() {/*aqui se hacen todos los calculos necesarios*/
         return ladoBase;
     }
 
